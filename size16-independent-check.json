@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-03T05:55:44.043672+09:00",
+  "size": 16,
+  "budget": 18,
+  "independent_seed_count": 114464,
+  "matching_cost_one_word_counts": 114464,
+  "total_candidate_word_occurrences": 26075229,
+  "independent_sixteen_clique_hits": 0,
+  "stream_sha256": "ecf0317ddeaa3c8cc9d18f82b5d8fdee7e1031093d83cc84508f36646c6160e4",
+  "source_sha256": "f378ea72ee9d8691d549aad72046c4a6caacbebc0551be16084b7f2ce820c096"
+}

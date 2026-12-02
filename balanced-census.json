@@ -1,0 +1,76 @@
+{
+  "scope": "balanced 291 boards under the cited degree and safe-pair reductions",
+  "result": "no_full_packing_at_any_possible_maximal_seed_size",
+  "coverage_sha256": "883cd120a45c3d108cb87efc529c7f2566b138742c07702f46545a25bbea8948",
+  "inclusive_size20": {
+    "size": 20,
+    "sha256": "c5f921efc7131fdb17bd774a55c21262c451de12b4a7a76fde1bf3a63e5c528e",
+    "file": "GAO-TWO-HIGH-20-20261203-0231.jsonl",
+    "seeds": 2163,
+    "tested": 247580,
+    "hits": 0
+  },
+  "canonical_total": 753170,
+  "stages": [
+    {
+      "size": 15,
+      "source": "fanunmarked15",
+      "budget": 18,
+      "rows": 13951,
+      "tested": 13951,
+      "hits": 0,
+      "ordered_journal_hash": "869c72a591e94d0e2444f2ab380d6038a505112755d6a9f5fce116a86131309e",
+      "roster_sha256": "345ce1fb8eb53d6d8d74ae0f9c3fd2dd85d447f909e250321224a25ce952d542",
+      "solver_sha256": "7b1c4ee7bb6dc22682aaac33f2f05e9cb74f821ecb673d9f535ded0724c2db61",
+      "stage_directory": "run291-gao-exact-board18-20261203-0351"
+    },
+    {
+      "size": 16,
+      "source": "fanunmarked16",
+      "budget": 18,
+      "rows": 114464,
+      "tested": 114464,
+      "hits": 0,
+      "ordered_journal_hash": "f4be1801a14e3c68e800152869c6de86edf9f607114d55eeba2d90570cc19bea",
+      "roster_sha256": "14c156d374f8cc786161e6f35a2a047a7127ece9f950ed9a68c3df047d2c5d70",
+      "solver_sha256": "7240efd557088acdb60068f0820c7e522105dbdb2ece88c0b40c9026c62613bd",
+      "stage_directory": "run291-final16-exact-cover-20261203-0550"
+    },
+    {
+      "size": 17,
+      "source": "fanunmarked17",
+      "budget": 18,
+      "rows": 305850,
+      "tested": 305850,
+      "hits": 0,
+      "ordered_journal_hash": "b48176ed5be1e086ccabd11b84e05bd29aa281fad95f5a89d030488eee89204b",
+      "roster_sha256": "a2ef47b77aeddc151cca3514ac840922a4caa98bfb1c36c18fd3d75d2700fc5e",
+      "solver_sha256": "7b1c4ee7bb6dc22682aaac33f2f05e9cb74f821ecb673d9f535ded0724c2db61",
+      "stage_directory": "run291-gao-exact-board18-20261203-0351"
+    },
+    {
+      "size": 18,
+      "source": "fanunmarked18",
+      "budget": 18,
+      "rows": 250148,
+      "tested": 250148,
+      "hits": 0,
+      "ordered_journal_hash": "5e603755bade979509fd81482085c9b228093e12e2735c69bd11d32ff659e692",
+      "roster_sha256": "6ce4f023c63f9d6158ffb721223d9a98a57b5805d8f87192d0cc00eaf0f9a5c7",
+      "solver_sha256": "7b1c4ee7bb6dc22682aaac33f2f05e9cb74f821ecb673d9f535ded0724c2db61",
+      "stage_directory": "run291-gao-exact-board18-20261203-0351"
+    },
+    {
+      "size": 19,
+      "source": "fanunmarked19",
+      "budget": 18,
+      "rows": 68757,
+      "tested": 68757,
+      "hits": 0,
+      "ordered_journal_hash": "1ff537bb7ed1fffa86fdf534e255b8454d296bb6ce2319e587712380d3142116",
+      "roster_sha256": "6e6feed43310ed93824a1a1e747d7caaa6b5b88bc46bdc758ffd7aa6ef5e3b0a",
+      "solver_sha256": "7b1c4ee7bb6dc22682aaac33f2f05e9cb74f821ecb673d9f535ded0724c2db61",
+      "stage_directory": "run291-gao-exact-board18-20261203-0351"
+    }
+  ]
+}
