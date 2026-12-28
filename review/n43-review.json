@@ -1,0 +1,42 @@
+{
+  "archives": {
+    "p100-n43-balanced-endgame.zip": {
+      "entries": 3031,
+      "hashed_files": 3030
+    },
+    "p100-n43-prebalanced-evidence.zip": {
+      "entries": 570,
+      "hashed_files": 569
+    }
+  },
+  "roles": {
+    "H7": 10,
+    "H1 PA24": 56,
+    "R1 rectangle": 3
+  },
+  "selected_usage": {
+    "short route": 6,
+    "corroboration": 4,
+    "independent alternative": 59
+  },
+  "public_notes_with_edition_map": 83,
+  "generators": 8,
+  "listed_import_paths": 35,
+  "explicit_txt_references": 61,
+  "missing_explicit_txt_references": [
+    "n43-291-both-nine-h012-closed.txt",
+    "n43-291-both-nine-h3456-closed.txt",
+    "n43-291-both-nine-h7-exclusion.txt",
+    "n43-291-mixed-h012-few-actives-closed.txt",
+    "n43-291-mixed-h012-four-and-many.txt",
+    "n43-291-mixed-h3-closed.txt",
+    "n43-291-mixed-h4-closed.txt",
+    "n43-291-mixed-h6-h5-closed.txt",
+    "n43-291-mixed-h7-closed.txt",
+    "n43-291-mixed-h8-closed.txt",
+    "n43-291-mixed-h9-frames.txt",
+    "n43-291-remaining-short-families-1926.txt",
+    "n43-292-balanced-short-and-frame.txt"
+  ],
+  "limits": "Comparison of public bytes and selected references. No solver or verifier rerun. No proof of coverage of the graph-to-CNF reductions."
+}

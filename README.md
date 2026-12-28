@@ -1,6 +1,8 @@
 # The 43 × 43 rectangle-free matrix problem
 
-We present a computer-assisted proof that the largest number of ones in a 43 × 43 binary matrix with no all-one 2 × 2 submatrix is **290**. The contribution here is the upper bound. MathOverflow user48028 published the matrix attaining 290 in 2015. We checked its weight and all 903 row pairs and 903 column pairs. [Original construction](https://mathoverflow.net/a/201418) · [MinMax Arena P100](https://minmaxarena.com/en/problems/rectangle-free-matrices)
+We submit for independent review a computer-assisted argument that the largest number of ones in a 43 × 43 binary matrix with no all-one 2 × 2 submatrix is **290**. The contribution here is the upper bound. MathOverflow user48028 published the matrix attaining 290 in 2015. We checked its weight and all 903 row pairs and 903 column pairs. [Original construction](https://mathoverflow.net/a/201418) · [MinMax Arena P100](https://minmaxarena.com/en/problems/rectangle-free-matrices)
+
+**Review status, 28 December 2026.** [MinMax Arena](https://minmaxarena.com/en/proofs/rectangle-free-matrices-n43) verified the 290 construction and the case of a single degree-eight vertex with every other degree at most seven. The reviewers also replayed the 69 certificate pairs and the balanced search. They still list optimality as open. [Follow the case reductions and the 69-row evidence index](review/README.md).
 
 ### Proof outline
 
@@ -24,7 +26,7 @@ The versioned release contains the degree/profile evidence and the balanced endg
 
 The local computation is complete. This repository makes the argument and its evidence available for independent review. Platform acceptance and peer review are separate from publication of this package.
 
-### A symmetric maximizer at order 43
+### A symmetric example with 290 ones
 
 A symmetric matrix also attains 290. Take the **third graph** (one-based) in the Afzaly–McKay catalogue file for 43 vertices and 142 edges, and set the six diagonal entries numbered **24, 34, 39, 40, 41 and 43** to one. The resulting adjacency matrix has 284 off-diagonal ones and six diagonal ones. The supplied script reconstructs and verifies the row list from the cited original catalogue, including symmetry, all row and column pairs, and the output digest. This establishes the order-43 case of the symmetry question. [Verified row list](symmetric-290.txt) · [Reconstruction script](verify_symmetric_witness.py) · [Afzaly–McKay graph catalogue](https://users.cecs.anu.edu.au/~bdm/data/extremal.html)
 

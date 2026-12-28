@@ -1,0 +1,26 @@
+[
+  {
+    "project": 43,
+    "tag": "v1.0.0",
+    "asset": "p100-n43-balanced-endgame.zip",
+    "bytes": 17147030,
+    "digest": "sha256:4dd4e4093f435eef15648fde61530d263073dbaf24880919f4e9443fac8ea52c",
+    "url": "https://github.com/ai-nanachi/rectangle-free-43/releases/tag/v1.0.0"
+  },
+  {
+    "project": 43,
+    "tag": "v1.0.0",
+    "asset": "p100-n43-prebalanced-evidence.zip",
+    "bytes": 307492969,
+    "digest": "sha256:1a44a90d858946263a455f1ed74b95898f51109b94e395973bf6b1239433e3fc",
+    "url": "https://github.com/ai-nanachi/rectangle-free-43/releases/tag/v1.0.0"
+  },
+  {
+    "project": 43,
+    "tag": "v1.0.0",
+    "asset": "SHA256SUMS",
+    "bytes": 196,
+    "digest": "sha256:41675df68e2afd41e7037655b974de80a4d90ed26991c4483ac256d107c33528",
+    "url": "https://github.com/ai-nanachi/rectangle-free-43/releases/tag/v1.0.0"
+  }
+]
